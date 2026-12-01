@@ -9,6 +9,13 @@ Maintained going forward: add a new dated entry for each push, in this same
 style (feature/fix name and files, then bullets on what changed and why),
 before or as part of the push itself.
 
+## 2026-12-01
+
+**Card Rewards check runs on GitHub Actions** (`.github/workflows/card-check.yml`, `.github/card-check.md`, `tests/card_feed.test.js`, `CLAUDE.md`)
+* The daily card check now runs as a GitHub workflow at about 6am Toronto time, instead of inside one Claude chat. Claude does the searching with read-only access; only `cards.json` is carried over, tested and committed to main, and the site deploys after it.
+* The instructions it follows are in `.github/card-check.md`. It can also be started by hand from the Actions tab.
+* The card feed test no longer has a fixed date in it, so the check can move card dates forward again.
+
 ## 2026-11-27
 
 **Deploy: no more missing-upload failures** (`.github/workflows/pages.yml`, `CLAUDE.md`)
