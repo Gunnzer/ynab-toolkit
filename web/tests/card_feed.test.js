@@ -54,13 +54,16 @@ describe("daily card details download", () => {
   });
 
   test("an older copy is replaced, and Check for updates always downloads", async () => {
-    const newer = { ...structuredClone(SHIPPED), checked: "2026-11-20" };
-    newer.cards[0].checked = "2026-11-20";
+    const later = new Date(`${SHIPPED.checked}T00:00:00Z`);
+    later.setUTCDate(later.getUTCDate() + 1);
+    const day = later.toISOString().slice(0, 10);
+    const newer = { ...structuredClone(SHIPPED), checked: day };
+    newer.cards[0].checked = day;
     const stale = await loadCatalogue({
       ...counting(newer), storage: memoryStorage(saved(NOW - FEED_MAX_AGE_MS)), now: NOW,
     });
     assert.equal(stale.source, "downloaded");
-    assert.equal(stale.checked, "2026-11-20");
+    assert.equal(stale.checked, day);
 
     const { calls, fetchJson } = counting(SHIPPED);
     await loadCatalogue({ fetchJson, storage: memoryStorage(saved(NOW)), now: NOW, force: true });

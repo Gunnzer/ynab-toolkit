@@ -1,0 +1,174 @@
+# Card Rewards check: keeps web/data/cards.json current, once a day.
+#
+# Claude does the searching in the first job, which can only read the
+# repository. Whatever it does, only web/data/cards.json is carried over. The
+# second job runs the full test suite on that one file (including the privacy
+# sweep), commits it to main and starts the Pages deploy. A push made with the
+# workflow's own token does not start other workflows by itself, so the deploy
+# is started with `gh workflow run`, which GitHub allows.
+#
+# The instructions Claude follows are in .github/card-check.md.
+#
+# Needs one repository secret: CLAUDE_CODE_OAUTH_TOKEN (from `claude
+# setup-token`, runs count against the Claude plan) or ANTHROPIC_API_KEY.
+
+name: Card Rewards check
+
+on:
+  # GitHub's schedule is in UTC: 10:41 UTC is 5:41 in Toronto in winter and
+  # 6:41 in summer. Scheduled runs often start some minutes late.
+  schedule:
+    - cron: "41 10 * * *"
+  workflow_dispatch:
+    inputs:
+      pass:
+        description: "Which check to run (auto: careful on Wednesday, quick on Saturday, offers otherwise)"
+        type: choice
+        options: [auto, careful, quick, offers]
+        default: auto
+
+permissions:
+  contents: read
+
+concurrency:
+  group: card-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.result.outputs.changed }}
+      base: ${{ steps.today.outputs.base }}
+      date: ${{ steps.today.outputs.date }}
+      pass: ${{ steps.today.outputs.pass }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Work out today in Toronto
+        id: today
+        env:
+          CHOSEN: ${{ inputs.pass || 'auto' }}
+        run: |
+          date=$(TZ=America/Toronto date +%F)
+          day=$(TZ=America/Toronto date +%A)
+          pass="$CHOSEN"
+          if [ "$pass" = auto ]; then
+            case "$day" in
+              Wednesday) pass=careful ;;
+              Saturday) pass=quick ;;
+              *) pass=offers ;;
+            esac
+          fi
+          {
+            echo "date=$date"
+            echo "day=$day"
+            echo "pass=$pass"
+            echo "base=$(git rev-parse HEAD)"
+          } >> "$GITHUB_OUTPUT"
+          echo "$day $date, $pass pass"
+      - name: Read the instructions
+        id: prompt
+        run: |
+          {
+            echo "text<<CARD_CHECK_EOF"
+            echo "Today is ${{ steps.today.outputs.day }} ${{ steps.today.outputs.date }} in Toronto. Today's pass: ${{ steps.today.outputs.pass }}."
+            echo
+            cat .github/card-check.md
+            echo "CARD_CHECK_EOF"
+          } >> "$GITHUB_OUTPUT"
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ steps.prompt.outputs.text }}
+          claude_args: >-
+            --max-turns 400
+            --permission-mode acceptEdits
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node --test:*)"
+            --disallowedTools "Bash(git push:*)"
+      - name: See what changed
+        id: result
+        run: |
+          git status --short
+          mkdir -p "$RUNNER_TEMP/card-check"
+          if git diff --quiet -- web/data/cards.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing new today." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            cp web/data/cards.json "$RUNNER_TEMP/card-check/"
+            if [ -s card-check-message.txt ]; then
+              head -c 4000 card-check-message.txt > "$RUNNER_TEMP/card-check/message.txt"
+            fi
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.result.outputs.changed == 'true'
+        with:
+          name: card-check
+          path: ${{ runner.temp }}/card-check/
+          retention-days: 14
+
+  publish:
+    needs: check
+    if: needs.check.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: card-check
+          path: ${{ runner.temp }}/card-check
+      - name: Stop if cards.json changed on main during the check
+        env:
+          BASE: ${{ needs.check.outputs.base }}
+        run: |
+          if ! git diff --quiet "$BASE" HEAD -- web/data/cards.json; then
+            echo "::error::web/data/cards.json changed on main while the check ran, so it was not overwritten. Run the check again."
+            exit 1
+          fi
+      - name: Use the checked file
+        run: cp "$RUNNER_TEMP/card-check/cards.json" web/data/cards.json
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Run the test suite
+        run: node --test "web/tests/*.test.js"
+      - name: Commit and publish
+        env:
+          DATE: ${{ needs.check.outputs.date }}
+          PASS: ${{ needs.check.outputs.pass }}
+        run: |
+          msg="$RUNNER_TEMP/card-check/message.txt"
+          if [ ! -s "$msg" ]; then
+            if [ "$PASS" = offers ]; then echo "Card offers $DATE" > "$msg"; else echo "Card details checked $DATE" > "$msg"; fi
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/cards.json
+          git commit -q -F "$msg"
+          for attempt in 1 2 3; do
+            git push -q origin HEAD:main && break
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 10
+            git pull -q --rebase origin main
+          done
+          { echo "## Card Rewards check"; echo; echo '```'; cat "$msg"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Deploy the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
