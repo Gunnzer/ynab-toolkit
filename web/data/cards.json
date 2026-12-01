@@ -1,6 +1,6 @@
 {
   "checked": "2026-11-18",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2137,17 +2137,6 @@
       "source": "No Frills, Loblaws and Atlantic Superstore Collect and Save pages, PC Optimum"
     },
     {
-      "id": "avion-avios-30-2026-11",
-      "title": "Avion to Avios: 30% transfer bonus",
-      "detail": "10,000 Avion points become 13,000 British Airways Avios. The extra Avios can post a few days later.",
-      "starts": "2026-11-01",
-      "ends": "2026-11-30",
-      "points": [
-        "avion"
-      ],
-      "source": "Milesopedia, AwardWallet"
-    },
-    {
       "id": "rogers-chexy-3-2026-11",
       "title": "Rogers Red: 1% extra on Chexy",
       "detail": "An extra 1% back on rent, bills and taxes paid through Chexy. That makes 3% with a Rogers, Fido or Shaw service. The extra 1% has a cap and can take months to post. Chexy charges its own fee.",
@@ -2160,18 +2149,6 @@
         "Chexy"
       ],
       "source": "Chexy, Milesopedia, NerdWallet"
-    },
-    {
-      "id": "aeroplan-black-friday-2026",
-      "title": "Aeroplan Black Friday: up to 10x eStore",
-      "detail": "Up to 10 Aeroplan points per $1 at select eStore shops, like Amazon. Aeroplan cardholders get 50% more eStore points. Air Canada gift cards earn 4 points per $1.",
-      "starts": "2026-11-19",
-      "ends": "2026-11-30",
-      "everyone": true,
-      "points": [
-        "aeroplan"
-      ],
-      "source": "Milesopedia, Prince of Travel, Points Miles and Bling"
     },
     {
       "id": "sdm-super-redemption-2026-11",
