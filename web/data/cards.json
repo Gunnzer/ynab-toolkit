@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-18",
-  "updated": "2026-12-01",
+  "checked": "2026-12-02",
+  "updated": "2026-12-02",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -149,14 +149,14 @@
         }
       ],
       "source": "americanexpress.com/ca, Milesopedia, Frugal Flyer",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 15000,
         "minSpend": 9000,
         "months": 12,
         "detail": "1,250 points for each monthly statement with $750 of purchases, for the first 12 months.",
         "source": "Milesopedia, PointsWise",
-        "checked": "2026-11-11"
+        "checked": "2026-12-02"
       }
     },
     {
@@ -210,14 +210,14 @@
         }
       ],
       "source": "americanexpress.com/ca, NerdWallet Canada, Rewards Canada",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 60000,
         "minSpend": 12000,
         "months": 12,
         "detail": "5,000 Membership Rewards points for each monthly statement with $1,000 of purchases, for the first 12 months.",
         "source": "Frugal Flyer, Milesopedia, PointsWise",
-        "checked": "2026-11-11"
+        "checked": "2026-12-02"
       }
     },
     {
@@ -284,14 +284,14 @@
         }
       ],
       "source": "americanexpress.com/ca, Milesopedia, NerdWallet Canada",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 45000,
         "minSpend": 7500,
         "months": 6,
         "detail": "35,000 Aeroplan points after $7,500 in the first 6 months, and 10,000 more for a purchase in month 13 (after the second year's fee).",
         "source": "American Express, Milesopedia",
-        "checked": "2026-11-11"
+        "checked": "2026-12-02"
       }
     },
     {
@@ -360,7 +360,7 @@
         }
       ],
       "source": "td.com, Milesopedia, The Point Calculator",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 50000,
         "minSpend": 12000,
@@ -368,7 +368,7 @@
         "firstYearFee": 0,
         "detail": "Up to 50,000 Aeroplan points over the first year, starting with 10,000 on the first purchase, for $12,000 of purchases in 12 months, with the first year's fee rebated.",
         "source": "Milesopedia, Prince of Travel, FlyTrippers",
-        "checked": "2026-11-11"
+        "checked": "2026-12-02"
       },
       "feeChange": {
         "fee": 159,
@@ -450,7 +450,7 @@
         }
       ],
       "source": "cibc.com, Finder Canada, Prince of Travel",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 50000,
         "minSpend": 12000,
@@ -458,7 +458,7 @@
         "firstYearFee": 0,
         "detail": "Up to 50,000 Aeroplan points: 10,000 on the first purchase, 15,000 after $6,000 in 6 months, and 25,000 after $12,000 in 12 months, paid at the first anniversary. The first year's fee is rebated.",
         "source": "CIBC, Milesopedia, Prince of Travel",
-        "checked": "2026-11-18"
+        "checked": "2026-12-02"
       }
     },
     {
@@ -545,7 +545,7 @@
         }
       ],
       "source": "scotiabank.com, Ratehub, Milesopedia",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 65000,
         "minSpend": 7500,
@@ -553,7 +553,7 @@
         "ends": "2027-01-03",
         "detail": "40,000 Scene+ points after $2,000 in the first 3 months, and 25,000 more after $7,500 in the first year.",
         "source": "InsideFlyer, Finly Wealth",
-        "checked": "2026-11-11"
+        "checked": "2026-12-02"
       }
     },
     {
@@ -616,7 +616,7 @@
         }
       ],
       "source": "scotiabank.com, NerdWallet Canada, Rewards Canada",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 35000,
         "minSpend": 10000,
@@ -624,7 +624,7 @@
         "ends": "2027-01-03",
         "detail": "15,000 Scene+ points after $3,000 in the first 3 months, and 20,000 more after $10,000 in the first 6 months.",
         "source": "Scotiabank, Milesopedia, Finly Wealth",
-        "checked": "2026-11-08"
+        "checked": "2026-12-02"
       }
     },
     {
@@ -684,7 +684,7 @@
         }
       ],
       "source": "scotiabank.com, Prince of Travel, Ratehub",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "pc-world-elite",
@@ -757,7 +757,7 @@
         }
       ],
       "source": "pcfinancial.ca, Ratehub, Milesopedia",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "points": 20000,
         "minSpend": 50,
@@ -844,7 +844,7 @@
         }
       ],
       "source": "rogersbank.com, Milesopedia, Prince of Travel",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "bmo-cashback-we",
@@ -928,7 +928,7 @@
         }
       ],
       "source": "bmo.com, NerdWallet Canada, Rates.ca, Ratehub",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "bmo-eclipse-vi",
@@ -1004,7 +1004,7 @@
         }
       ],
       "source": "bmo.com, NerdWallet Canada, Milesopedia",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "rbc-avion-vi",
@@ -1044,7 +1044,7 @@
         }
       ],
       "source": "rbcroyalbank.com, NerdWallet Canada, Ratehub",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "cibc-dividend-vi",
@@ -1094,7 +1094,7 @@
         }
       ],
       "source": "cibc.com, Milesopedia, Frugal Flyer",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "amex-simplycash-preferred",
@@ -1153,7 +1153,7 @@
         }
       ],
       "source": "americanexpress.com/ca, Rewards Canada, Frugal Flyer",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "cash": 250,
         "minSpend": 2000,
@@ -1211,7 +1211,7 @@
         }
       ],
       "source": "americanexpress.com/ca, Frugal Flyer, creditcardGenius",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "td-first-class-vi",
@@ -1292,7 +1292,7 @@
         }
       ],
       "source": "td.com, MoneySense",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "td-cashback-vi",
@@ -1383,7 +1383,7 @@
         }
       ],
       "source": "td.com, MoneySense, creditcardGenius",
-      "checked": "2026-11-18",
+      "checked": "2026-12-02",
       "welcome": {
         "cash": 350,
         "minSpend": 3500,
@@ -1448,7 +1448,7 @@
         }
       ],
       "source": "cibc.com, creditcardGenius, Milesopedia",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "tangerine-mc",
@@ -1532,7 +1532,7 @@
         }
       ],
       "source": "tangerine.ca",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "amex-platinum",
@@ -1571,7 +1571,11 @@
       "perks": [
         {
           "kind": "travel",
-          "text": "Unlimited lounge access: Centurion, Plaza Premium, Priority Pass and more (1,550+ lounges)"
+          "text": "Lounge access: Centurion, Plaza Premium, Priority Pass and more (1,550+ lounges)"
+        },
+        {
+          "kind": "travel",
+          "text": "From January 1, 2027: 6 Plaza Premium and 6 Priority Pass visits a year, guests included, unlimited again after $20,000 of purchases in a calendar year. Centurion lounges stay unlimited"
         },
         {
           "kind": "travel",
@@ -1605,10 +1609,10 @@
         "months": 3,
         "detail": "70,000 Membership Rewards points after $10,000 in the first 3 months, with up to 30,000 more later in the first year.",
         "source": "American Express, Milesopedia, PaySmarter",
-        "checked": "2026-11-11"
+        "checked": "2026-12-02"
       },
       "fxFee": 0.025,
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "amex-aeroplan-reserve",
@@ -1694,10 +1698,10 @@
         "months": 3,
         "detail": "60,000 Aeroplan points after $7,500 in the first 3 months, with up to 25,000 more for spending later in the first year.",
         "source": "Milesopedia, PointsWise",
-        "checked": "2026-11-06"
+        "checked": "2026-12-02"
       },
       "fxFee": 0.025,
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "td-aeroplan-vip",
@@ -1783,7 +1787,7 @@
       ],
       "source": "td.com, Milesopedia, Unravel Travel",
       "fxFee": 0.025,
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "cibc-aeroplan-vip",
@@ -1856,7 +1860,7 @@
       ],
       "source": "cibc.com, Milesopedia, Frugal Flyer, Money.ca",
       "fxFee": 0.025,
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "scotia-platinum-amex",
@@ -1891,7 +1895,7 @@
         }
       ],
       "source": "scotiabank.com, Milesopedia, Ratehub",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "marriott-bonvoy-amex",
@@ -1956,7 +1960,7 @@
         "checked": "2026-11-11"
       },
       "fxFee": 0.025,
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "mbna-rewards-we",
@@ -2008,7 +2012,7 @@
       ],
       "source": "mbna.ca, Milesopedia, Frugal Flyer",
       "fxFee": 0.025,
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     },
     {
       "id": "bmo-eclipse-vip",
@@ -2111,7 +2115,7 @@
         }
       ],
       "source": "BMO announcement, Prince of Travel, Milesopedia",
-      "checked": "2026-11-18"
+      "checked": "2026-12-02"
     }
   ],
   "offers": [
