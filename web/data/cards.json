@@ -2229,6 +2229,33 @@
         "Marriott"
       ],
       "source": "Milesopedia, InsideFlyer"
+    },
+    {
+      "id": "air-canada-vacations-aeroplan-2026",
+      "title": "Air Canada Vacations: up to 20,000 Aeroplan points",
+      "detail": "Earn extra Aeroplan points on select packages, up to 20,000 per member. The amount depends on the destination. Travel must be completed by December 31, 2026. Add your Aeroplan number when booking.",
+      "starts": "2026-01-01",
+      "ends": "2026-12-31",
+      "everyone": true,
+      "points": [
+        "aeroplan"
+      ],
+      "source": "Milesopedia, Air Canada Vacations, Travelweek"
+    },
+    {
+      "id": "marriott-resort-b9248-2026-11",
+      "title": "Marriott resorts: 5,000 points a night",
+      "detail": "Use code B9248 for 3 or more nights at a participating resort. Earn 5,000 points a night. Stays from November 1, 2026. Book by June 27, 2027.",
+      "starts": "2026-11-01",
+      "ends": "2027-06-27",
+      "everyone": true,
+      "points": [
+        "bonvoy"
+      ],
+      "shops": [
+        "Marriott"
+      ],
+      "source": "Milesopedia, AwardWallet"
     }
   ],
   "tiers": {
