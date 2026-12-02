@@ -11,6 +11,9 @@ before or as part of the push itself.
 
 ## 2026-12-02
 
+**Card Rewards check: thorough again** (`.github/workflows/card-check.yml`, `.github/card-check.md`)
+* The check runs on Opus, and its list of sources and card programs is now a checklist it must go through every day. The first working run did only 3 searches before saying there was nothing new.
+
 **Card Rewards check: keep Claude's log** (`.github/workflows/card-check.yml`)
 * Each run saves Claude's own messages as a downloadable file (kept 7 days), since the job log hides them. The first runs with the new key stopped early and there was no way to see why.
 
