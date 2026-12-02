@@ -1,0 +1,86 @@
+# Card Rewards check, compared across models. Started by hand only, never
+# publishes anything: each run works on its own copy of cards.json with known
+# answers planted in it (.github/evals/plant.js), and the before and after
+# files, Claude's log and the test results are kept as downloads for grading.
+#
+# Scenarios:
+#   offers - three real running offers taken out (should be found again) and
+#            one that ended last week put in (should be removed); offers pass.
+#   facts  - three wrong figures on well-known cards (should be corrected);
+#            quick pass.
+
+name: Card Rewards check eval
+
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "Models, as a JSON list"
+        default: '["claude-opus-5-5","claude-sonnet-5-5","claude-haiku-5-5"]'
+      scenarios:
+        description: "Scenarios and repeats, as a JSON list"
+        default: '["offers-1","offers-2","facts-1"]'
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        model: ${{ fromJSON(inputs.models) }}
+        scenario: ${{ fromJSON(inputs.scenarios) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Plant the known answers
+        id: plant
+        env:
+          SCENARIO: ${{ matrix.scenario }}
+        run: |
+          kind="${SCENARIO%-*}"
+          node .github/evals/plant.js "$kind" web/data/cards.json
+          mkdir -p "$RUNNER_TEMP/eval"
+          cp web/data/cards.json "$RUNNER_TEMP/eval/before.json"
+          if [ "$kind" = facts ]; then pass=quick; else pass=offers; fi
+          {
+            echo "text<<CARD_CHECK_EOF"
+            echo "Today is $(TZ=America/Toronto date +%A) $(TZ=America/Toronto date +%F) in Toronto. Today's pass: $pass."
+            echo
+            cat .github/card-check.md
+            echo "CARD_CHECK_EOF"
+          } >> "$GITHUB_OUTPUT"
+      - uses: anthropics/claude-code-action@v1
+        continue-on-error: true
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ steps.plant.outputs.text }}
+          claude_args: >-
+            --model ${{ matrix.model }}
+            --max-turns 400
+            --permission-mode acceptEdits
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node --test:*)"
+            --disallowedTools "Bash(git push:*)"
+      - name: Collect the results
+        if: always()
+        run: |
+          cp web/data/cards.json "$RUNNER_TEMP/eval/after.json"
+          cp card-check-message.txt "$RUNNER_TEMP/eval/" 2>/dev/null || true
+          cp "$RUNNER_TEMP/claude-execution-output.json" "$RUNNER_TEMP/eval/" 2>/dev/null || true
+          git status --short > "$RUNNER_TEMP/eval/changed-files.txt"
+          node --test "web/tests/*.test.js" > "$RUNNER_TEMP/eval/tests.txt" 2>&1; echo $? > "$RUNNER_TEMP/eval/tests-exit.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-${{ matrix.model }}-${{ matrix.scenario }}
+          path: ${{ runner.temp }}/eval/
+          retention-days: 14
