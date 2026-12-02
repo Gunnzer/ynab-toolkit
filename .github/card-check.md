@@ -11,6 +11,7 @@ The Card Rewards tabs in the app are Wallet, Best card, Spending, Points, Bonuse
 - **careful** (Wednesdays): all of steps 2 to 8, thoroughly.
 - **quick** (Saturdays): all of steps 2 to 8, as a quick check.
 - **offers** (every other day): step 5 (events and offers) plus steps 7 and 8. For cards, perks and welcome offers, only act on clear news of a change you come across while searching.
+- On careful and quick days, do step 2 for every card even when its `checked` date is recent: the date says when it was last looked at, not that its figures are right. In the model eval no run caught a wrong fee or rate on a quick day for this reason.
 
 ## Steps
 

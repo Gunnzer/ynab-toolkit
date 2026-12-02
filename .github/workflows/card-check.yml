@@ -74,6 +74,10 @@ jobs:
             echo "base=$(git rev-parse HEAD)"
           } >> "$GITHUB_OUTPUT"
           echo "$day $date, $pass pass"
+      # Haiku with a fixed search recipe, then Opus reviewing only what it
+      # changed, scored the same as Opus alone in the model eval of
+      # 2026-12-02 (.github/workflows/card-check-eval.yml) at a fraction of
+      # the cost on days with nothing new.
       - name: Read the instructions
         id: prompt
         run: |
@@ -82,6 +86,8 @@ jobs:
             echo "Today is ${{ steps.today.outputs.day }} ${{ steps.today.outputs.date }} in Toronto. Today's pass: ${{ steps.today.outputs.pass }}."
             echo
             cat .github/card-check.md
+            echo
+            cat .github/card-check-recipe.md
             echo "CARD_CHECK_EOF"
           } >> "$GITHUB_OUTPUT"
       - uses: anthropics/claude-code-action@v1
@@ -91,18 +97,62 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: ${{ steps.prompt.outputs.text }}
           claude_args: >-
-            --model claude-opus-5-5
+            --model claude-haiku-5-5
             --max-turns 400
             --permission-mode acceptEdits
             --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node --test:*)"
             --disallowedTools "Bash(git push:*)"
-      # Claude's own messages are hidden in the job log; keep them as a file
-      # so a run that stops early or finds nothing can be read afterwards.
+      - name: Keep the check's log and put back running offers
+        id: first
+        if: always()
+        env:
+          TODAY: ${{ steps.today.outputs.date }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/logs"
+          cp "$RUNNER_TEMP/claude-execution-output.json" "$RUNNER_TEMP/logs/check.json" 2>/dev/null || true
+          cp card-check-coverage.md "$RUNNER_TEMP/logs/" 2>/dev/null || true
+          git show HEAD:web/data/cards.json > "$RUNNER_TEMP/cards-before.json"
+          node .github/card-guard.js "$RUNNER_TEMP/cards-before.json" web/data/cards.json "$TODAY"
+          if git diff --quiet -- web/data/cards.json; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Read the review instructions
+        id: review
+        if: steps.first.outputs.changed == 'true'
+        run: |
+          {
+            echo "text<<CARD_CHECK_EOF"
+            echo "Today is ${{ steps.today.outputs.day }} ${{ steps.today.outputs.date }} in Toronto."
+            echo
+            cat .github/card-check-review.md
+            echo "CARD_CHECK_EOF"
+          } >> "$GITHUB_OUTPUT"
+      - uses: anthropics/claude-code-action@v1
+        if: steps.first.outputs.changed == 'true'
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ steps.review.outputs.text }}
+          claude_args: >-
+            --model claude-opus-5-5
+            --max-turns 200
+            --permission-mode acceptEdits
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node --test:*),Bash(git diff:*),Bash(git show:*)"
+            --disallowedTools "Bash(git push:*)"
+      - name: Keep the review's log and check running offers again
+        if: steps.first.outputs.changed == 'true'
+        env:
+          TODAY: ${{ steps.today.outputs.date }}
+        run: |
+          cp "$RUNNER_TEMP/claude-execution-output.json" "$RUNNER_TEMP/logs/review.json" 2>/dev/null || true
+          cp card-check-review.md "$RUNNER_TEMP/logs/" 2>/dev/null || true
+          node .github/card-guard.js "$RUNNER_TEMP/cards-before.json" web/data/cards.json "$TODAY"
+      # Claude's own messages are hidden in the job log; keep them as files
+      # so any run can be read afterwards.
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: claude-log
-          path: ${{ runner.temp }}/claude-execution-output.json
+          path: ${{ runner.temp }}/logs/
           if-no-files-found: ignore
           retention-days: 7
       - name: See what changed

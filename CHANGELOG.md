@@ -11,6 +11,14 @@ before or as part of the push itself.
 
 ## 2026-12-02
 
+**Card Rewards check: Haiku with a recipe, reviewed by Opus** (`.github/workflows/card-check.yml`, `.github/card-guard.js`, `.github/card-check.md`, `CLAUDE.md`)
+* The daily check now runs on Haiku with the fixed search recipe; when it changes anything, Opus checks just those changes and undoes what it cannot confirm. In a blind-judged eval this scored the same as Opus alone (64 vs 61), at much lower cost on days with nothing new.
+* A small script puts back any offer removed before its end date, the cheaper model's typical mistake.
+* Quick and careful passes now check every card's figures even when its checked date is recent; in the eval no model caught a planted wrong fee because of that.
+
+**Card offers: three running offers the daily check had missed** (`web/data/cards.json`)
+* 30% bonus moving Amex points to Accor (to Dec 13), 15% off Air Canada flight rewards for Aeroplan cardholders (to Jan 11), 1,000 Bonvoy points per stay with code S2449 (to Dec 21). All found by eval runs and confirmed by the judge.
+
 **Card Rewards check: a search recipe and a review step, for cheaper models** (`.github/card-check-recipe.md`, `.github/card-check-review.md`, `.github/workflows/card-check-eval.yml`, `.github/evals/plant.js`)
 * A fixed list of 41 searches and pages for the offers step, built from what Opus actually searched, with RedFlagDeals and the big Canadian stores (Loblaw banners, Shoppers, Sobeys, Metro, Walmart, Costco, Canadian Tire, Home Depot, Best Buy, Amazon, Rexall, London Drugs, the gas brands) named, a coverage table to show nothing was skipped, and an evidence rule: no offer without a page that states it.
 * An Opus review step that checks only what a cheaper model changed, and undoes anything it cannot confirm.
