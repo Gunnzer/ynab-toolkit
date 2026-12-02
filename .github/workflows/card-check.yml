@@ -95,6 +95,15 @@ jobs:
             --permission-mode acceptEdits
             --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node --test:*)"
             --disallowedTools "Bash(git push:*)"
+      # Claude's own messages are hidden in the job log; keep them as a file
+      # so a run that stops early or finds nothing can be read afterwards.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: claude-log
+          path: ${{ runner.temp }}/claude-execution-output.json
+          if-no-files-found: ignore
+          retention-days: 7
       - name: See what changed
         id: result
         run: |
