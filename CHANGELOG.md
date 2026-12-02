@@ -11,6 +11,11 @@ before or as part of the push itself.
 
 ## 2026-12-02
 
+**Card Rewards check: a search recipe and a review step, for cheaper models** (`.github/card-check-recipe.md`, `.github/card-check-review.md`, `.github/workflows/card-check-eval.yml`, `.github/evals/plant.js`)
+* A fixed list of 41 searches and pages for the offers step, built from what Opus actually searched, with RedFlagDeals and the big Canadian stores (Loblaw banners, Shoppers, Sobeys, Metro, Walmart, Costco, Canadian Tire, Home Depot, Best Buy, Amazon, Rexall, London Drugs, the gas brands) named, a coverage table to show nothing was skipped, and an evidence rule: no offer without a page that states it.
+* An Opus review step that checks only what a cheaper model changed, and undoes anything it cannot confirm.
+* The eval now hides its planted answers from git (the first round's runs found them with `git diff`) and uses planted figures that appear nowhere else in the file.
+
 **Card Rewards check: model comparison eval** (`.github/workflows/card-check-eval.yml`, `.github/evals/plant.js`)
 * A hand-started workflow runs the daily check for several models on a copy of the card data with known answers planted (running offers taken out, an ended one put in, three wrong card figures) and keeps the results for grading. It never publishes.
 
