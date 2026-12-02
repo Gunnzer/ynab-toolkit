@@ -9,6 +9,11 @@ Maintained going forward: add a new dated entry for each push, in this same
 style (feature/fix name and files, then bullets on what changed and why),
 before or as part of the push itself.
 
+## 2026-12-02
+
+**Card Rewards check: keep Claude's log** (`.github/workflows/card-check.yml`)
+* Each run saves Claude's own messages as a downloadable file (kept 7 days), since the job log hides them. The first runs with the new key stopped early and there was no way to see why.
+
 ## 2026-12-01
 
 **Card Rewards check runs on GitHub Actions** (`.github/workflows/card-check.yml`, `.github/card-check.md`, `tests/card_feed.test.js`, `CLAUDE.md`)
