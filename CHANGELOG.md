@@ -11,6 +11,9 @@ before or as part of the push itself.
 
 ## 2026-12-02
 
+**Card Rewards check: model comparison eval** (`.github/workflows/card-check-eval.yml`, `.github/evals/plant.js`)
+* A hand-started workflow runs the daily check for several models on a copy of the card data with known answers planted (running offers taken out, an ended one put in, three wrong card figures) and keeps the results for grading. It never publishes.
+
 **Card Rewards check: thorough again** (`.github/workflows/card-check.yml`, `.github/card-check.md`)
 * The check runs on Opus, and its list of sources and card programs is now a checklist it must go through every day. The first working run did only 3 searches before saying there was nothing new.
 
