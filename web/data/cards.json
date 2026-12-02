@@ -2185,6 +2185,50 @@
         "Shell"
       ],
       "source": "Scotiabank, Milesopedia"
+    },
+    {
+      "id": "amex-accor-30-2026-12",
+      "title": "30% bonus moving Amex points to Accor",
+      "detail": "Move Membership Rewards to ALL Accor at a 30% bonus. 1,000 points become 650 ALL Accor points instead of 500. Open to every Canadian Membership Rewards cardholder.",
+      "starts": "2026-11-30",
+      "ends": "2026-12-13",
+      "points": [
+        "mr"
+      ],
+      "source": "Prince of Travel, Rewards Canada, InsideFlyer"
+    },
+    {
+      "id": "aeroplan-15-off-flights-2026",
+      "title": "15% off Air Canada reward flights",
+      "detail": "Aeroplan cardholders save 15% on Air Canada flight rewards. Flights must be operated by Air Canada, Rouge or Express. Book by Jan 11 for travel until Dec 31, 2027. It becomes a permanent card benefit from Jan 12.",
+      "starts": "2026-09-10",
+      "ends": "2027-01-11",
+      "cards": [
+        "amex-aeroplan",
+        "td-aeroplan-vi",
+        "cibc-aeroplan-vi",
+        "amex-aeroplan-reserve",
+        "td-aeroplan-vip",
+        "cibc-aeroplan-vip"
+      ],
+      "points": [
+        "aeroplan"
+      ],
+      "source": "Prince of Travel, Milesopedia, Air Canada"
+    },
+    {
+      "id": "bonvoy-s2449-2026",
+      "title": "1,000 Bonvoy points per stay",
+      "detail": "Book the rate with promo code S2449 and arrive on a Thursday or Sunday. Get 1,000 bonus points per stay. Only participating hotels, mostly in the US with some in Canada.",
+      "starts": "2026-09-28",
+      "ends": "2026-12-21",
+      "points": [
+        "bonvoy"
+      ],
+      "shops": [
+        "Marriott"
+      ],
+      "source": "Milesopedia, InsideFlyer"
     }
   ],
   "tiers": {
