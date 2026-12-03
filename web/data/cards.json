@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2155,21 +2155,6 @@
       "source": "Chexy, Milesopedia, NerdWallet"
     },
     {
-      "id": "sdm-super-redemption-2026-11",
-      "title": "Shoppers Super Redemption: up to $900 off",
-      "detail": "Redeem 500,000 PC Optimum points for $900 off. Smaller tiers give less. Online from Nov 26 at 2pm ET, in stores Nov 27. The value comes off the price before tax.",
-      "starts": "2026-11-26",
-      "ends": "2026-12-02",
-      "everyone": true,
-      "points": [
-        "pc"
-      ],
-      "shops": [
-        "Shoppers Drug Mart"
-      ],
-      "source": "RedFlagDeals, 89X"
-    },
-    {
       "id": "scotia-shell-extra-3c-2026",
       "title": "Extra 3¢/L at Shell",
       "detail": "Link a Scotiabank card to Shell Go+. Get an extra 3¢/L off, on top of the usual 3¢/L. Select provinces only.",
@@ -2256,6 +2241,18 @@
         "Marriott"
       ],
       "source": "Milesopedia, AwardWallet"
+    },
+    {
+      "id": "bonvoy-points-purchase-45-2026-12",
+      "title": "45% bonus buying Bonvoy points",
+      "detail": "Buy 2,000 or more Bonvoy points and get 45% more. Counts on up to 200,000 points bought. Your account must be at least 30 days old.",
+      "starts": "2026-12-01",
+      "ends": "2026-12-07",
+      "everyone": true,
+      "points": [
+        "bonvoy"
+      ],
+      "source": "Milesopedia"
     }
   ],
   "tiers": {
