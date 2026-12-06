@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-02",
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2157,19 +2157,20 @@
     {
       "id": "scotia-shell-extra-3c-2026",
       "title": "Extra 3¢/L at Shell",
-      "detail": "Link a Scotiabank card to Shell Go+. Get an extra 3¢/L off, on top of the usual 3¢/L. Select provinces only.",
+      "detail": "Link a Scotiabank or Tangerine card to Shell Go+. Get an extra 3¢/L off, on top of the usual 3¢/L. Select provinces only.",
       "starts": "2026-10-05",
       "ends": "2026-12-31",
       "cards": [
         "scotia-gold-amex",
         "scotia-passport-vi",
         "scotia-momentum-vi",
-        "scotia-platinum-amex"
+        "scotia-platinum-amex",
+        "tangerine-mc"
       ],
       "shops": [
         "Shell"
       ],
-      "source": "Scotiabank, Milesopedia"
+      "source": "Scotiabank, Milesopedia, Prince of Travel, Tangerine"
     },
     {
       "id": "amex-accor-30-2026-12",
