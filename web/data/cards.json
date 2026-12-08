@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-02",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2190,7 +2190,7 @@
     {
       "id": "aeroplan-15-off-flights-2026",
       "title": "15% off Air Canada reward flights",
-      "detail": "Aeroplan cardholders save 15% on Air Canada flight rewards. Flights must be operated by Air Canada, Rouge or Express. Book by Jan 11 for travel until Dec 31, 2027. It becomes a permanent card benefit from Jan 12.",
+      "detail": "Aeroplan cardholders save 15% on the points for Air Canada flight rewards, on the base fare only. Flights must be operated by Air Canada, Rouge or Express. Book by Jan 11 for travel until Dec 31, 2027. It becomes a permanent card benefit from Jan 12.",
       "starts": "2026-09-10",
       "ends": "2027-01-11",
       "cards": [
@@ -2251,18 +2251,6 @@
       "source": "Milesopedia, AwardWallet"
     },
     {
-      "id": "bonvoy-points-purchase-45-2026-12",
-      "title": "45% bonus buying Bonvoy points",
-      "detail": "Buy 2,000 or more Bonvoy points and get 45% more. Counts on up to 200,000 points bought. Your account must be at least 30 days old.",
-      "starts": "2026-12-01",
-      "ends": "2026-12-07",
-      "everyone": true,
-      "points": [
-        "bonvoy"
-      ],
-      "source": "Milesopedia"
-    },
-    {
       "id": "aeroplan-fourth-night-free-2026",
       "title": "Free fourth night on Aeroplan hotel stays",
       "detail": "Every 3 nights booked with points in one stay get 1 more free. Only for Aeroplan credit cardholders. Points-only bookings, not cash and points. Book by Jan 11, 2027.",
@@ -2278,6 +2266,51 @@
       ],
       "source": "Air Canada",
       "link": "https://www.aircanada.com/ca/en/aco/home/aeroplan/promotions/4thnight.html"
+    },
+    {
+      "id": "aeroplan-buy-points-bonus-2026-12",
+      "title": "Up to 100% bonus buying Aeroplan points",
+      "detail": "Buy Aeroplan points and get a bonus. The bigger the purchase, the bigger the bonus, up to 100% at 90,000 points or more. Some members see a smaller bonus.",
+      "starts": "2026-11-19",
+      "ends": "2026-12-10",
+      "everyone": true,
+      "points": [
+        "aeroplan"
+      ],
+      "source": "Milesopedia, Prince of Travel, Upgraded Points, One Mile at a Time",
+      "link": "https://milesopedia.com/en/offers/buy-points/buy-aeroplan-points-bonus/"
+    },
+    {
+      "id": "freshco-scene-redeem-2026-12",
+      "title": "20% back in Scene+ points at FreshCo",
+      "detail": "Redeem Scene+ points for groceries at FreshCo and get 20% back in points. Runs December 3 to 9. Capped at 1,000 bonus points in total.",
+      "starts": "2026-12-03",
+      "ends": "2026-12-09",
+      "everyone": true,
+      "shops": [
+        "FreshCo"
+      ],
+      "points": [
+        "scene"
+      ],
+      "source": "RedFlagDeals, SmartCanucks (Ontario), Rewards Canada",
+      "link": "https://smartcanucks.ca/freshco-ontario-scene-bonus-redemption-event-december-3rd-9th-get-20-back-in-scene-points/"
+    },
+    {
+      "id": "shell-24-days-scene-2026-12",
+      "title": "Shell 24 Days of Giving: bonus Scene+ points",
+      "detail": "Get a different bonus Scene+ offer in the Shell app each day until December 24. Points can take up to two weeks to post.",
+      "starts": "2026-12-01",
+      "ends": "2026-12-24",
+      "everyone": true,
+      "shops": [
+        "Shell"
+      ],
+      "points": [
+        "scene"
+      ],
+      "source": "Rewards Canada, RedFlagDeals",
+      "link": "https://blog.rewardscanada.ca/daily-update/december-2-2026"
     }
   ],
   "tiers": {
