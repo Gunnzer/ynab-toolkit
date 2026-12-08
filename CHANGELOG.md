@@ -9,6 +9,13 @@ Maintained going forward: add a new dated entry for each push, in this same
 style (feature/fix name and files, then bullets on what changed and why),
 before or as part of the push itself.
 
+## 2026-12-07
+
+**Card offers: a link to each offer's page** (`web/js/pages/mycards.js`, `web/js/tools/card_rewards.js`, `web/js/tools/card_catalogue.js`, `web/js/ui.js`, `web/css/app.css`, `web/data/cards.json`, `web/tests/privacy.test.js`, `web/tests/card_rewards.test.js`, `.github/card-check.md`, `.github/card-check-review.md`, `CLAUDE.md`)
+* Each offer in Wallet's Offers and events has an icon on its heading that opens the offer's own page in a new tab, folded or not, without telling the page where you came from.
+* Offers carry an optional `link`, accepted only as a plain https address; the privacy test lets through that exact field and nothing else, so an address anywhere else still stops the deploy.
+* Links added for 8 of the current offers. The daily check and its review now fill in and check a link for every offer, from a page they actually saw.
+
 ## 2026-12-02
 
 **Card Rewards check: Haiku with a recipe, reviewed by Opus** (`.github/workflows/card-check.yml`, `.github/card-guard.js`, `.github/card-check.md`, `CLAUDE.md`)
