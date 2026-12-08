@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-02",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2254,6 +2254,22 @@
         "bonvoy"
       ],
       "source": "Milesopedia"
+    },
+    {
+      "id": "aeroplan-fourth-night-free-2026",
+      "title": "Free fourth night on Aeroplan hotel stays",
+      "detail": "Every 3 nights booked with points in one stay get 1 more free. Only for Aeroplan credit cardholders. Points-only bookings, not cash and points. Book by Jan 11, 2027.",
+      "starts": "2023-09-13",
+      "ends": "2027-01-11",
+      "cards": [
+        "amex-aeroplan",
+        "td-aeroplan-vi",
+        "cibc-aeroplan-vi",
+        "amex-aeroplan-reserve",
+        "td-aeroplan-vip",
+        "cibc-aeroplan-vip"
+      ],
+      "source": "Air Canada"
     }
   ],
   "tiers": {
