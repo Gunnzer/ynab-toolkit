@@ -67,6 +67,19 @@ test("no email addresses", () => {
   }
 });
 
+// An offer's own page is the one address the card details may carry: a link
+// the person taps, never loaded by the app (at explicit user request). Only
+// the exact "link" value of each offer in data/cards.json is let through, so
+// an address anywhere else in that file (a source, a note) still fails.
+function withoutOfferLinks(file) {
+  if (file.name !== "data/cards.json") return file.text;
+  let text = file.text;
+  for (const offer of JSON.parse(text).offers || []) {
+    if (typeof offer.link === "string") text = text.split(`"link": ${JSON.stringify(offer.link)}`).join("");
+  }
+  return text;
+}
+
 test("no third party hosts appear anywhere", () => {
   // api.ynab.com is the only host the app talks to. app.ynab.com is a link
   // the user clicks to fetch a token. Nothing else should be referenced:
@@ -76,7 +89,7 @@ test("no third party hosts appear anywhere", () => {
     "api.ynab.com", "app.ynab.com", "www.w3.org", "localhost", "127.0.0.1",
   ]);
   for (const file of SCANNED) {
-    for (const [, host] of file.text.matchAll(urls)) {
+    for (const [, host] of withoutOfferLinks(file).matchAll(urls)) {
       assert.ok(allowed.has(host), `${file.name} references ${host}`);
     }
   }

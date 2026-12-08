@@ -2138,7 +2138,8 @@
         "Your Independent Grocer",
         "Atlantic Superstore"
       ],
-      "source": "No Frills, Loblaws and Atlantic Superstore Collect and Save pages, PC Optimum"
+      "source": "No Frills, Loblaws and Atlantic Superstore Collect and Save pages, PC Optimum",
+      "link": "https://www.nofrills.ca/en/collection/collect-and-save"
     },
     {
       "id": "rogers-chexy-3-2026-11",
@@ -2152,7 +2153,8 @@
       "shops": [
         "Chexy"
       ],
-      "source": "Chexy, Milesopedia, NerdWallet"
+      "source": "Chexy, Milesopedia, NerdWallet",
+      "link": "https://chexy.co/rogers"
     },
     {
       "id": "scotia-shell-extra-3c-2026",
@@ -2170,7 +2172,8 @@
       "shops": [
         "Shell"
       ],
-      "source": "Scotiabank, Milesopedia, Prince of Travel, Tangerine"
+      "source": "Scotiabank, Milesopedia, Prince of Travel, Tangerine",
+      "link": "https://www.shell.ca/en_ca/drivers/loyalty-and-payment/partners/scotiabank.html"
     },
     {
       "id": "amex-accor-30-2026-12",
@@ -2181,7 +2184,8 @@
       "points": [
         "mr"
       ],
-      "source": "Prince of Travel, Rewards Canada, InsideFlyer"
+      "source": "Prince of Travel, Rewards Canada, InsideFlyer",
+      "link": "https://princeoftravel.com/deals/amex-mr-accor-transfer-bonus/"
     },
     {
       "id": "aeroplan-15-off-flights-2026",
@@ -2200,7 +2204,8 @@
       "points": [
         "aeroplan"
       ],
-      "source": "Prince of Travel, Milesopedia, Air Canada"
+      "source": "Prince of Travel, Milesopedia, Air Canada",
+      "link": "https://princeoftravel.com/deals/aeroplan-credit-cards-15-off-air-canada-flight-rewards/"
     },
     {
       "id": "bonvoy-s2449-2026",
@@ -2214,7 +2219,8 @@
       "shops": [
         "Marriott"
       ],
-      "source": "Milesopedia, InsideFlyer"
+      "source": "Milesopedia, InsideFlyer",
+      "link": "https://www.insideflyer.com/posts/marriott-offers-1-000-points-at-132-canadian-hotels/"
     },
     {
       "id": "air-canada-vacations-aeroplan-2026",
@@ -2226,7 +2232,8 @@
       "points": [
         "aeroplan"
       ],
-      "source": "Milesopedia, Air Canada Vacations, Travelweek"
+      "source": "Milesopedia, Air Canada Vacations, Travelweek",
+      "link": "https://vacations.aircanada.com/en/aeroplan/aeroplan-offers"
     },
     {
       "id": "marriott-resort-b9248-2026-11",
@@ -2269,7 +2276,8 @@
         "td-aeroplan-vip",
         "cibc-aeroplan-vip"
       ],
-      "source": "Air Canada"
+      "source": "Air Canada",
+      "link": "https://www.aircanada.com/ca/en/aco/home/aeroplan/promotions/4thnight.html"
     }
   ],
   "tiers": {

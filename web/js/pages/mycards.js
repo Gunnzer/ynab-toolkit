@@ -10,7 +10,7 @@ import {
 } from "../tools/card_catalogue.js";
 import { browserFetchJson, loadCatalogue, useSavedCatalogue } from "../tools/card_feed.js";
 import {
-  asPreferred, centsPerPoint, daysSince, groupName, groupUnit, offersFor, pickLabel, purchaseLabel, shortName,
+  asPreferred, centsPerPoint, daysSince, groupName, groupUnit, offerLink, offersFor, pickLabel, purchaseLabel, shortName,
   transferRatio, walletCards,
 } from "../tools/card_rewards.js";
 import { cardEarnings, spendItems } from "../tools/card_spending.js";
@@ -327,6 +327,7 @@ export function myCardsPage(app) {
     const offers = offersFor(OFFERS, held, localToday());
     if (!offers.length) return;
     const names = Object.fromEntries(held.map((c) => [c.id, shortName(c)]));
+    const anyLink = offers.some(({ offer }) => offerLink(offer.link));
     offersHost.append(el("div", { class: "card mycards-offers" },
       sectionTitle("Offers and events"),
       offers.map(({ offer, status, cardIds }) => el("details", {
@@ -340,7 +341,8 @@ export function myCardsPage(app) {
       el("summary", {},
         el("span", { class: "reward-offer-title", text: offer.title }),
         pill(status === "now" ? `Until ${shortDate(offer.ends)}` : `Starts ${shortDate(offer.starts)}`,
-          status === "now" ? "ok" : "info")),
+          status === "now" ? "ok" : "info"),
+        offerPageLink(offer, anyLink)),
       // Short lines, not a paragraph (reported live: "hard to read + too
       // much to read"): one bullet per sentence, then where and for which
       // card, then the source on its own small line.
@@ -737,4 +739,20 @@ export function myCardsPage(app) {
   renderAll();
   refreshCatalogue().then(loadSpending);
   return root;
+}
+
+// One tap to the offer's own page, right on its heading, so it works with the
+// offer folded (at explicit user request: "there needs to be links so I can
+// easily access it"). A click on a link inside <summary> follows the link
+// without toggling the offer. No referrer, so the page never learns where
+// the tap came from.
+function offerPageLink(offer, anyLink) {
+  const href = offerLink(offer.link);
+  // An offer with no page keeps the link's space, so every date pill lines up.
+  if (!href) return anyLink ? el("span", { class: "mycards-offer-link", "aria-hidden": "true" }) : "";
+  const site = new URL(href).hostname.replace(/^www\./, "");
+  return el("a", {
+    class: "mycards-offer-link", href, target: "_blank", rel: "noopener noreferrer", referrerpolicy: "no-referrer",
+    title: `Open the offer page (${site})`, "aria-label": `Open the offer page on ${site}`,
+  }, icon("external", { size: 18 }));
 }

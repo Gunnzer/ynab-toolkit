@@ -282,6 +282,7 @@ export function validateCatalogue(data) {
       if (offer?.[key] !== undefined && !Array.isArray(offer[key])) problems.push(`Offer ${name}: ${key} is not a list.`);
     }
     if (offer?.everyone !== undefined && typeof offer.everyone !== "boolean") problems.push(`Offer ${name}: everyone is not true or false.`);
+    if (offer?.link !== undefined && !offerLink(offer.link)) problems.push(`Offer ${name}: link must be a plain https address.`);
     if (offer?.earn !== undefined) {
       if (!Array.isArray(offer.earn) || !offer.earn.length) {
         problems.push(`Offer ${name}: earn is not a list of rules.`);
@@ -322,6 +323,18 @@ export function validateCatalogue(data) {
  * marked with the offer, and earnFor() only uses one where it beats the
  * card's normal rate, so a muddled offer can never make a card look worse.
  */
+// The one place a web address is allowed in the card details: the page an
+// offer is described on, opened by the person tapping it (at explicit user
+// request: "there needs to be links so I can easily access it"). Only a
+// plain https address, so a bad file can never put a script or a login in it.
+export function offerLink(value) {
+  if (typeof value !== "string" || value.length > 500) return null;
+  let url;
+  try { url = new URL(value); } catch { return null; }
+  if (url.protocol !== "https:" || url.username || url.password || !url.hostname.includes(".")) return null;
+  return url.href;
+}
+
 export function withOffers(cards, offers, today) {
   if (!today) return cards;
   const live = (offers || []).filter((o) => Array.isArray(o?.earn) && o.earn.length &&

@@ -98,6 +98,9 @@ const ICONS = {
   clock:
     '<circle cx="12" cy="12" r="8.5"/>' +
     '<path d="M12 7.5V12l3 2"/>',
+  external:
+    '<path d="M13.5 4.5h6v6"/><path d="M19.5 4.5 11 13"/>' +
+    '<path d="M17.5 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8.5a2 2 0 0 1 2-2h4"/>',
   layout:
     '<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/>' +
     '<rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/>' +

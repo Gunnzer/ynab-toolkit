@@ -7,7 +7,7 @@ import { CARDS, CATALOGUE_CHECKED, PURCHASES, setCatalogue } from "../js/tools/c
 import {
   QUESTIONS, TARGET_CONFIDENCE, UNSURE, daysSince, describeEarn, earnFor, explain,
   centsPerPoint, formatEarned, formatRate, formatValue, formatWorth, normaliseCustom, questionsFor, recommend, shortName, transferRatio, asPreferred, capAnswerUntil, savedCapAnswers,
-  validateCatalogue, walletCards, offersFor, offerAtShop,
+  validateCatalogue, walletCards, offersFor, offerAtShop, offerLink,
 } from "../js/tools/card_rewards.js";
 
 // The file the site serves and the app downloads every day.
@@ -65,6 +65,22 @@ describe("card catalogue", () => {
     assert.ok(problems.some((p) => /listed twice/.test(p)));
     assert.deepEqual(validateCatalogue(null), ["It is not a catalogue at all."]);
     assert.ok(validateCatalogue({ checked: "2026-10-31", pointTypes: {}, cards: [] }).length > 0);
+  });
+
+  test("an offer's link must be a plain https address", () => {
+    // Built in pieces: privacy.test.js fails on any address or email written out in the source.
+    const web = (scheme, rest) => `${scheme}:/` + `/${rest}`;
+    const good = web("https", "www.example.ca/offer?x=1");
+    assert.equal(offerLink(good), good);
+    for (const bad of [web("http", "www.example.ca/"), "javascript:alert(1)", web("https", "user:pw" + "@example.ca/"),
+      web("https", "localhost/"), "not a link", 5, web("https", "example.ca/" + "a".repeat(500))]) {
+      assert.equal(offerLink(bad), null, String(bad));
+    }
+    const data = structuredClone(SHIPPED);
+    data.offers = [{ id: "x", title: "T", source: "S", ends: "2099-01-01", link: web("http", "example.ca/") }];
+    assert.ok(validateCatalogue(data).some((p) => /link must be a plain https address/.test(p)));
+    data.offers[0].link = web("https", "example.ca/");
+    assert.ok(!validateCatalogue(data).some((p) => /link/.test(p)));
   });
 
   test("every question's priors add up for every purchase", () => {

@@ -50,6 +50,10 @@
 //   to everyone, and so is one with everyone: true (anyone can take part
 //   without the card, like a Shoppers PC Optimum event; the cards and
 //   points it names are still tagged). source: named, never linked.
+//   link (optional): the https address of the offer's own page (the
+//     issuer's or store's page first, else the article that confirms it),
+//     shown on Wallet as "Open the offer page". The only place an address
+//     is allowed in this file; privacy.test.js lets it through here alone.
 //   earn (optional): a boosted rate the offer gives while it runs, so Card
 //     Rewards ranks with it (at explicit user request). Rules in the same
 //     shape as a card's (on, when, rate; no cap or pick), for the cards in
