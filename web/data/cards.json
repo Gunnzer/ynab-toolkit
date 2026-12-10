@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-02",
-  "updated": "2026-12-08",
+  "checked": "2026-12-09",
+  "updated": "2026-12-09",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -149,7 +149,7 @@
         }
       ],
       "source": "americanexpress.com/ca, Milesopedia, Frugal Flyer",
-      "checked": "2026-12-02",
+      "checked": "2026-12-09",
       "welcome": {
         "points": 15000,
         "minSpend": 9000,
@@ -284,7 +284,7 @@
         }
       ],
       "source": "americanexpress.com/ca, Milesopedia, NerdWallet Canada",
-      "checked": "2026-12-02",
+      "checked": "2026-12-09",
       "welcome": {
         "points": 45000,
         "minSpend": 7500,
@@ -360,7 +360,7 @@
         }
       ],
       "source": "td.com, Milesopedia, The Point Calculator",
-      "checked": "2026-12-02",
+      "checked": "2026-12-09",
       "welcome": {
         "points": 50000,
         "minSpend": 12000,
@@ -684,7 +684,7 @@
         }
       ],
       "source": "scotiabank.com, Prince of Travel, Ratehub",
-      "checked": "2026-12-02"
+      "checked": "2026-12-09"
     },
     {
       "id": "pc-world-elite",
@@ -928,7 +928,7 @@
         }
       ],
       "source": "bmo.com, NerdWallet Canada, Rates.ca, Ratehub",
-      "checked": "2026-12-02"
+      "checked": "2026-12-09"
     },
     {
       "id": "bmo-eclipse-vi",
@@ -1701,7 +1701,7 @@
         "checked": "2026-12-02"
       },
       "fxFee": 0.025,
-      "checked": "2026-12-02"
+      "checked": "2026-12-09"
     },
     {
       "id": "td-aeroplan-vip",
