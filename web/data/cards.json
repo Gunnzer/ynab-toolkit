@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-09",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2279,22 +2279,6 @@
       ],
       "source": "Milesopedia, Prince of Travel, Upgraded Points, One Mile at a Time",
       "link": "https://milesopedia.com/en/offers/buy-points/buy-aeroplan-points-bonus/"
-    },
-    {
-      "id": "freshco-scene-redeem-2026-12",
-      "title": "20% back in Scene+ points at FreshCo",
-      "detail": "Redeem Scene+ points for groceries at FreshCo and get 20% back in points. Runs December 3 to 9. Capped at 1,000 bonus points in total.",
-      "starts": "2026-12-03",
-      "ends": "2026-12-09",
-      "everyone": true,
-      "shops": [
-        "FreshCo"
-      ],
-      "points": [
-        "scene"
-      ],
-      "source": "RedFlagDeals, SmartCanucks (Ontario), Rewards Canada",
-      "link": "https://smartcanucks.ca/freshco-ontario-scene-bonus-redemption-event-december-3rd-9th-get-20-back-in-scene-points/"
     },
     {
       "id": "shell-24-days-scene-2026-12",
