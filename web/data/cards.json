@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-09",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2266,19 +2266,6 @@
       ],
       "source": "Air Canada",
       "link": "https://www.aircanada.com/ca/en/aco/home/aeroplan/promotions/4thnight.html"
-    },
-    {
-      "id": "aeroplan-buy-points-bonus-2026-12",
-      "title": "Up to 100% bonus buying Aeroplan points",
-      "detail": "Buy Aeroplan points and get a bonus. The bigger the purchase, the bigger the bonus, up to 100% at 90,000 points or more. Some members see a smaller bonus.",
-      "starts": "2026-11-19",
-      "ends": "2026-12-10",
-      "everyone": true,
-      "points": [
-        "aeroplan"
-      ],
-      "source": "Milesopedia, Prince of Travel, Upgraded Points, One Mile at a Time",
-      "link": "https://milesopedia.com/en/offers/buy-points/buy-aeroplan-points-bonus/"
     },
     {
       "id": "shell-24-days-scene-2026-12",
