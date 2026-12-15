@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-09",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2176,18 +2176,6 @@
       "link": "https://www.shell.ca/en_ca/drivers/loyalty-and-payment/partners/scotiabank.html"
     },
     {
-      "id": "amex-accor-30-2026-12",
-      "title": "30% bonus moving Amex points to Accor",
-      "detail": "Move Membership Rewards to ALL Accor at a 30% bonus. 1,000 points become 650 ALL Accor points instead of 500. Open to every Canadian Membership Rewards cardholder.",
-      "starts": "2026-11-30",
-      "ends": "2026-12-13",
-      "points": [
-        "mr"
-      ],
-      "source": "Prince of Travel, Rewards Canada, InsideFlyer",
-      "link": "https://princeoftravel.com/deals/amex-mr-accor-transfer-bonus/"
-    },
-    {
       "id": "aeroplan-15-off-flights-2026",
       "title": "15% off Air Canada reward flights",
       "detail": "Aeroplan cardholders save 15% on the points for Air Canada flight rewards, on the base fare only. Flights must be operated by Air Canada, Rouge or Express. Book by Jan 11 for travel until Dec 31, 2027. It becomes a permanent card benefit from Jan 12.",
@@ -2296,8 +2284,8 @@
       "points": [
         "pc"
       ],
-      "source": "Shoppers Drug Mart, RedFlagDeals",
-      "link": "https://www.shoppersdrugmart.ca/"
+      "source": "Milesopedia, Shoppers Drug Mart",
+      "link": "https://milesopedia.com/en/rewards/special-offers/shoppers-drug-mart-redemption-event/"
     },
     {
       "id": "cineplex-picture-perfect-holiday-2026",
