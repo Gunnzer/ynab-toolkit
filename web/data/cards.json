@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-09",
-  "updated": "2026-12-15",
+  "checked": "2026-12-16",
+  "updated": "2026-12-16",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -149,7 +149,7 @@
         }
       ],
       "source": "americanexpress.com/ca, Milesopedia, Frugal Flyer",
-      "checked": "2026-12-09",
+      "checked": "2026-12-16",
       "welcome": {
         "points": 15000,
         "minSpend": 9000,
@@ -284,7 +284,7 @@
         }
       ],
       "source": "americanexpress.com/ca, Milesopedia, NerdWallet Canada",
-      "checked": "2026-12-09",
+      "checked": "2026-12-16",
       "welcome": {
         "points": 45000,
         "minSpend": 7500,
@@ -360,7 +360,7 @@
         }
       ],
       "source": "td.com, Milesopedia, The Point Calculator",
-      "checked": "2026-12-09",
+      "checked": "2026-12-16",
       "welcome": {
         "points": 50000,
         "minSpend": 12000,
@@ -545,7 +545,7 @@
         }
       ],
       "source": "scotiabank.com, Ratehub, Milesopedia",
-      "checked": "2026-12-02",
+      "checked": "2026-12-16",
       "welcome": {
         "points": 65000,
         "minSpend": 7500,
@@ -684,7 +684,7 @@
         }
       ],
       "source": "scotiabank.com, Prince of Travel, Ratehub",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "pc-world-elite",
@@ -844,7 +844,7 @@
         }
       ],
       "source": "rogersbank.com, Milesopedia, Prince of Travel",
-      "checked": "2026-12-02"
+      "checked": "2026-12-16"
     },
     {
       "id": "bmo-cashback-we",
@@ -928,7 +928,7 @@
         }
       ],
       "source": "bmo.com, NerdWallet Canada, Rates.ca, Ratehub",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "bmo-eclipse-vi",
@@ -1292,7 +1292,7 @@
         }
       ],
       "source": "td.com, MoneySense",
-      "checked": "2026-12-02"
+      "checked": "2026-12-16"
     },
     {
       "id": "td-cashback-vi",
@@ -1701,7 +1701,7 @@
         "checked": "2026-12-02"
       },
       "fxFee": 0.025,
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "td-aeroplan-vip",
@@ -1787,7 +1787,7 @@
       ],
       "source": "td.com, Milesopedia, Unravel Travel",
       "fxFee": 0.025,
-      "checked": "2026-12-02"
+      "checked": "2026-12-16"
     },
     {
       "id": "cibc-aeroplan-vip",
@@ -1960,7 +1960,7 @@
         "checked": "2026-11-11"
       },
       "fxFee": 0.025,
-      "checked": "2026-12-02"
+      "checked": "2026-12-16"
     },
     {
       "id": "mbna-rewards-we",
@@ -2236,7 +2236,8 @@
       "shops": [
         "Marriott"
       ],
-      "source": "Milesopedia, AwardWallet"
+      "source": "Milesopedia, AwardWallet",
+      "link": "https://milesopedia.com/en/rewards/special-offers/promotion-marriott-bonvoy/"
     },
     {
       "id": "aeroplan-fourth-night-free-2026",
