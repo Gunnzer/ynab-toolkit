@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2269,24 +2269,8 @@
       "points": [
         "scene"
       ],
-      "source": "Rewards Canada, RedFlagDeals",
-      "link": "https://blog.rewardscanada.ca/daily-update/december-2-2026"
-    },
-    {
-      "id": "shoppers-year-end-redemption-2026-12",
-      "title": "Shoppers Super Redemption: up to $900 off",
-      "detail": "Redeem 50,000 points for $75 off. Up to $900 off for 500,000 points. Tax is paid on the full price before points come off.",
-      "starts": "2026-12-11",
-      "ends": "2026-12-16",
-      "everyone": true,
-      "shops": [
-        "Shoppers Drug Mart"
-      ],
-      "points": [
-        "pc"
-      ],
-      "source": "Milesopedia, Shoppers Drug Mart",
-      "link": "https://milesopedia.com/en/rewards/special-offers/shoppers-drug-mart-redemption-event/"
+      "source": "Credit Card Genius, Shell",
+      "link": "https://creditcardgenius.ca/news/shell-24-days-of-giving"
     },
     {
       "id": "cineplex-picture-perfect-holiday-2026",
