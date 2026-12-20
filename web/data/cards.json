@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2287,6 +2287,22 @@
       ],
       "source": "Cineplex, RedFlagDeals",
       "link": "https://www.cineplex.com/promos/pictureperfectholiday"
+    },
+    {
+      "id": "aeroplan-3-5x-economy-2026-12",
+      "title": "Up to 3.5x bonus Aeroplan points on flights",
+      "detail": "Economy fares paid in cash, not Basic. Routes: Toronto to Kelowna, or Canada to Hong Kong, Phoenix, Puerto Vallarta, Ecuador or Portugal. Book Dec 15 to 28, 2026. Travel by Sep 30, 2027.",
+      "starts": "2026-12-15",
+      "ends": "2026-12-28",
+      "everyone": true,
+      "points": [
+        "aeroplan"
+      ],
+      "shops": [
+        "Air Canada"
+      ],
+      "source": "Milesopedia, Frequent Flyer Bonuses, Rewards Canada",
+      "link": "https://milesopedia.com/en/actualites/programmes/aeroplan-bonus-points-vols/"
     }
   ],
   "tiers": {
