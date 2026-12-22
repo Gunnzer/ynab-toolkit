@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2196,21 +2196,6 @@
       "link": "https://princeoftravel.com/deals/aeroplan-credit-cards-15-off-air-canada-flight-rewards/"
     },
     {
-      "id": "bonvoy-s2449-2026",
-      "title": "1,000 Bonvoy points per stay",
-      "detail": "Book the rate with promo code S2449 and arrive on a Thursday or Sunday. Get 1,000 bonus points per stay. Only participating hotels, mostly in the US with some in Canada.",
-      "starts": "2026-09-28",
-      "ends": "2026-12-21",
-      "points": [
-        "bonvoy"
-      ],
-      "shops": [
-        "Marriott"
-      ],
-      "source": "Milesopedia, InsideFlyer",
-      "link": "https://www.insideflyer.com/posts/marriott-offers-1-000-points-at-132-canadian-hotels/"
-    },
-    {
       "id": "air-canada-vacations-aeroplan-2026",
       "title": "Air Canada Vacations: up to 20,000 Aeroplan points",
       "detail": "Earn extra Aeroplan points on select packages, up to 20,000 per member. The amount depends on the destination. Travel must be completed by December 31, 2026. Add your Aeroplan number when booking.",
@@ -2221,6 +2206,19 @@
         "aeroplan"
       ],
       "source": "Milesopedia, Air Canada Vacations, Travelweek",
+      "link": "https://vacations.aircanada.com/en/aeroplan/aeroplan-offers"
+    },
+    {
+      "id": "aeroplan-26-percent-packages-2026-12",
+      "title": "Aeroplan points worth 26% more on packages",
+      "detail": "Book a new Air Canada Vacations package from Dec 21 to 31, 2026. Travel from Jan 1 to Apr 30, 2027. Use Aeroplan points on a flight-inclusive package booked online.",
+      "starts": "2026-12-21",
+      "ends": "2026-12-31",
+      "everyone": true,
+      "points": [
+        "aeroplan"
+      ],
+      "source": "Air Canada Vacations",
       "link": "https://vacations.aircanada.com/en/aeroplan/aeroplan-offers"
     },
     {
