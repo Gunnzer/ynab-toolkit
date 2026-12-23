@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2144,7 +2144,7 @@
     {
       "id": "rogers-chexy-3-2026-11",
       "title": "Rogers Red: 1% extra on Chexy",
-      "detail": "An extra 1% back on rent, bills and taxes paid through Chexy. That makes 3% with a Rogers, Fido or Shaw service. The extra 1% has a cap and can take months to post. Chexy charges its own fee.",
+      "detail": "An extra 1% back on rent, bills and taxes paid through Chexy. That makes 3% with a Rogers, Fido or Shaw service. The extra 1% is capped at $10,000 of payments and can take up to 5 months to post. Chexy charges its own fee.",
       "starts": "2026-11-11",
       "ends": "2027-05-10",
       "cards": [
