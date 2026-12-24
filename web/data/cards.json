@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2301,6 +2301,21 @@
       ],
       "source": "Milesopedia, Frequent Flyer Bonuses, Rewards Canada",
       "link": "https://milesopedia.com/en/actualites/programmes/aeroplan-bonus-points-vols/"
+    },
+    {
+      "id": "shoppers-40k-online-2026-12",
+      "title": "Shoppers online: 40,000 points for $150",
+      "detail": "Online orders only. Spend $150 or more for 40,000 PC Optimum points. Ends December 24, 2026.",
+      "ends": "2026-12-24",
+      "everyone": true,
+      "shops": [
+        "Shoppers Drug Mart"
+      ],
+      "points": [
+        "pc"
+      ],
+      "source": "Shoppers Drug Mart homepage",
+      "link": "https://www.shoppersdrugmart.ca/en/"
     }
   ],
   "tiers": {
