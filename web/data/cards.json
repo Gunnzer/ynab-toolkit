@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2255,22 +2255,6 @@
       "link": "https://www.aircanada.com/ca/en/aco/home/aeroplan/promotions/4thnight.html"
     },
     {
-      "id": "shell-24-days-scene-2026-12",
-      "title": "Shell 24 Days of Giving: bonus Scene+ points",
-      "detail": "Get a different bonus Scene+ offer in the Shell app each day until December 24. Points can take up to two weeks to post.",
-      "starts": "2026-12-01",
-      "ends": "2026-12-24",
-      "everyone": true,
-      "shops": [
-        "Shell"
-      ],
-      "points": [
-        "scene"
-      ],
-      "source": "Credit Card Genius, Shell",
-      "link": "https://creditcardgenius.ca/news/shell-24-days-of-giving"
-    },
-    {
       "id": "cineplex-picture-perfect-holiday-2026",
       "title": "Cineplex: 1,500 Scene+ points for 3 movies",
       "detail": "See any 3 movies as a Scene+ member. Tickets paid with points do not count.",
@@ -2303,10 +2287,23 @@
       "link": "https://milesopedia.com/en/actualites/programmes/aeroplan-bonus-points-vols/"
     },
     {
-      "id": "shoppers-40k-online-2026-12",
-      "title": "Shoppers online: 40,000 points for $150",
-      "detail": "Online orders only. Spend $150 or more for 40,000 PC Optimum points. Ends December 24, 2026.",
-      "ends": "2026-12-24",
+      "id": "aeroplan-hyatt-punta-cana-2026-11",
+      "title": "Up to 5,000 Aeroplan points, Punta Cana packages",
+      "detail": "2,500 bonus points per member on a Hyatt Vivid Punta Cana package, 5,000 in Vantage Club rooms. Minimum 7 nights. Book by Dec 27, 2026, travel by Apr 30, 2027. Points post after travel.",
+      "starts": "2026-11-30",
+      "ends": "2026-12-27",
+      "everyone": true,
+      "points": [
+        "aeroplan"
+      ],
+      "source": "Air Canada Vacations",
+      "link": "https://vacations.aircanada.com/en/all-deals/aeroplan-points-hyatt-punta-cana"
+    },
+    {
+      "id": "pc-health-digital-pharmacy-3000-2026-12",
+      "title": "3,000 PC Optimum points for a pharmacy profile",
+      "detail": "Create your first Digital Pharmacy profile by Dec 31, 2026. Needs a prescription on file at a PC Health pharmacy. Only in AB, BC, MB, NS, ON, SK and the NWT. Points arrive 4 to 6 weeks later.",
+      "ends": "2026-12-31",
       "everyone": true,
       "shops": [
         "Shoppers Drug Mart"
@@ -2314,8 +2311,8 @@
       "points": [
         "pc"
       ],
-      "source": "Shoppers Drug Mart homepage",
-      "link": "https://www.shoppersdrugmart.ca/en/"
+      "source": "PC Health",
+      "link": "https://www.pchealth.ca/en/rx-care-sdm"
     }
   ],
   "tiers": {
