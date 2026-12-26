@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2313,6 +2313,18 @@
       ],
       "source": "PC Health",
       "link": "https://www.pchealth.ca/en/rx-care-sdm"
+    },
+    {
+      "id": "aeroplan-points-sale-30-2026-12",
+      "title": "Aeroplan points on sale: up to 30% off",
+      "detail": "Buy Aeroplan points at a discount: 15% off at 15,000 points, 30% off at 110,000. The discount may vary by member. Ends January 8, 2027, 11:59 p.m. Pacific.",
+      "ends": "2027-01-08",
+      "everyone": true,
+      "points": [
+        "aeroplan"
+      ],
+      "source": "Milesopedia",
+      "link": "https://milesopedia.com/en/rewards/special-offers/aeroplan-promotions/"
     }
   ],
   "tiers": {
