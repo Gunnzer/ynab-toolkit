@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "pointTypes": {
     "mr": {
       "name": "Amex Membership Rewards",
@@ -2157,25 +2157,6 @@
       "link": "https://chexy.co/rogers"
     },
     {
-      "id": "scotia-shell-extra-3c-2026",
-      "title": "Extra 3¢/L at Shell",
-      "detail": "Link a Scotiabank or Tangerine card to Shell Go+. Get an extra 3¢/L off, on top of the usual 3¢/L. Select provinces only.",
-      "starts": "2026-10-05",
-      "ends": "2026-12-31",
-      "cards": [
-        "scotia-gold-amex",
-        "scotia-passport-vi",
-        "scotia-momentum-vi",
-        "scotia-platinum-amex",
-        "tangerine-mc"
-      ],
-      "shops": [
-        "Shell"
-      ],
-      "source": "Scotiabank, Milesopedia, Prince of Travel, Tangerine",
-      "link": "https://www.shell.ca/en_ca/drivers/loyalty-and-payment/partners/scotiabank.html"
-    },
-    {
       "id": "aeroplan-15-off-flights-2026",
       "title": "15% off Air Canada reward flights",
       "detail": "Aeroplan cardholders save 15% on the points for Air Canada flight rewards, on the base fare only. Flights must be operated by Air Canada, Rouge or Express. Book by Jan 11 for travel until Dec 31, 2027. It becomes a permanent card benefit from Jan 12.",
@@ -2194,32 +2175,6 @@
       ],
       "source": "Prince of Travel, Milesopedia, Air Canada",
       "link": "https://princeoftravel.com/deals/aeroplan-credit-cards-15-off-air-canada-flight-rewards/"
-    },
-    {
-      "id": "air-canada-vacations-aeroplan-2026",
-      "title": "Air Canada Vacations: up to 20,000 Aeroplan points",
-      "detail": "Earn extra Aeroplan points on select packages, up to 20,000 per member. The amount depends on the destination. Travel must be completed by December 31, 2026. Add your Aeroplan number when booking.",
-      "starts": "2026-01-01",
-      "ends": "2026-12-31",
-      "everyone": true,
-      "points": [
-        "aeroplan"
-      ],
-      "source": "Milesopedia, Air Canada Vacations, Travelweek",
-      "link": "https://vacations.aircanada.com/en/aeroplan/aeroplan-offers"
-    },
-    {
-      "id": "aeroplan-26-percent-packages-2026-12",
-      "title": "Aeroplan points worth 26% more on packages",
-      "detail": "Book a new Air Canada Vacations package from Dec 21 to 31, 2026. Travel from Jan 1 to Apr 30, 2027. Use Aeroplan points on a flight-inclusive package booked online.",
-      "starts": "2026-12-21",
-      "ends": "2026-12-31",
-      "everyone": true,
-      "points": [
-        "aeroplan"
-      ],
-      "source": "Air Canada Vacations",
-      "link": "https://vacations.aircanada.com/en/aeroplan/aeroplan-offers"
     },
     {
       "id": "marriott-resort-b9248-2026-11",
@@ -2253,37 +2208,6 @@
       ],
       "source": "Air Canada",
       "link": "https://www.aircanada.com/ca/en/aco/home/aeroplan/promotions/4thnight.html"
-    },
-    {
-      "id": "cineplex-picture-perfect-holiday-2026",
-      "title": "Cineplex: 1,500 Scene+ points for 3 movies",
-      "detail": "See any 3 movies as a Scene+ member. Tickets paid with points do not count.",
-      "starts": "2026-11-27",
-      "ends": "2026-12-31",
-      "everyone": true,
-      "shops": [
-        "Cineplex"
-      ],
-      "points": [
-        "scene"
-      ],
-      "source": "Cineplex, RedFlagDeals",
-      "link": "https://www.cineplex.com/promos/pictureperfectholiday"
-    },
-    {
-      "id": "pc-health-digital-pharmacy-3000-2026-12",
-      "title": "3,000 PC Optimum points for a pharmacy profile",
-      "detail": "Create your first Digital Pharmacy profile by Dec 31, 2026. Needs a prescription on file at a PC Health pharmacy. Only in AB, BC, MB, NS, ON, SK and the NWT. Points arrive 4 to 6 weeks later.",
-      "ends": "2026-12-31",
-      "everyone": true,
-      "shops": [
-        "Shoppers Drug Mart"
-      ],
-      "points": [
-        "pc"
-      ],
-      "source": "PC Health",
-      "link": "https://www.pchealth.ca/en/rx-care-sdm"
     },
     {
       "id": "aeroplan-points-sale-30-2026-12",
